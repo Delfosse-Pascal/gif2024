@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="bb-depth" content="1">
+<title>Lecteur musique — Pascal</title>
+<script>
+(function(){try{var t=localStorage.getItem('bb_theme');if(t)document.documentElement.setAttribute('data-theme',t);var f=parseInt(localStorage.getItem('bb_font')||'0',10);var L=['"UnifrakturCook","Pirata One","MedievalSharp","Cinzel",Georgia,serif','"Cinzel","Cormorant Garamond",Georgia,serif','"Cormorant Garamond","Times New Roman",serif','"Trebuchet MS","Lucida Sans Unicode",Verdana,sans-serif','"Courier New",Consolas,monospace'];if(!isNaN(f)&&f>=0&&f<L.length)document.documentElement.style.setProperty('--font-app',L[f]);}catch(e){}})();
+</script>
+<link rel="canonical" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/">
+<link rel="icon" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/favicondepascal.png" type="image/png">
+<link rel="icon" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/favicondepascal.ico" type="image/x-icon">
+<link rel="stylesheet" type="text/css" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/style.css">
+<script src="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/script.js"></script>
+<script src="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/menu.js" defer></script>
+<link rel="stylesheet" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/basedusite.css">
+<link rel="stylesheet" href="../assets/styles.css">
+<script src="../assets/app.js" defer></script>
+</head>
+<body data-variant="5">
+<nav class="social-menu" aria-label="Réseaux sociaux">
+  <ul>
+    <li><a href="https://fr.pinterest.com/pascal509/mes-tableaux-tous-genre/" target="_blank" rel="noopener">Pinterest</a></li>
+    <li><a href="https://www.flickr.com/photos/delfossepascal" target="_blank" rel="noopener">Flickr</a></li>
+    <li><a href="https://www.tumblr.com/lestoilesdepascal" target="_blank" rel="noopener">Tumblr</a></li>
+    <li><a href="https://x.com/PascalDelfossee" target="_blank" rel="noopener">X</a></li>
+    <li><a href="https://www.youtube.com/c/DelfossePascal" target="_blank" rel="noopener">YouTube</a></li>
+  </ul>
+</nav>
+<header class="bb-header">
+  <div class="toolbar" role="toolbar" aria-label="Barre d'outils">
+    <button id="btn-music" type="button">Musique</button>
+    <button id="btn-font"  type="button">Police</button>
+    <button id="btn-home"  type="button">Accueil</button>
+    <button id="btn-theme" type="button">Mode</button>
+  </div>
+</header>
+<main class="bb-content"><section class="hero">
+  <h1>♫ Lecteur de musique ♫</h1>
+  <p>Cette fenêtre reste ouverte pendant que vous naviguez. Fermez-la pour stopper la lecture.</p>
+</section>
+<section style="max-width:520px;margin:0 auto;background:var(--card-bg);border:1px solid var(--card-border);padding:18px;border-radius:14px;box-shadow:var(--shadow);">
+<audio id="player" controls style="width:100%;margin-bottom:12px;"></audio>
+<div style="display:flex;gap:8px;justify-content:center;margin-bottom:12px;flex-wrap:wrap;">
+  <button type="button" id="prev-trk" style="padding:8px 14px;border-radius:8px;background:var(--accent-2);color:white;border:none;cursor:pointer;font-family:var(--font-app);">◀ Précédent</button>
+  <button type="button" id="next-trk" style="padding:8px 14px;border-radius:8px;background:var(--accent-2);color:white;border:none;cursor:pointer;font-family:var(--font-app);">Suivant ▶</button>
+  <button type="button" id="shuffle-trk" style="padding:8px 14px;border-radius:8px;background:var(--accent);color:white;border:none;cursor:pointer;font-family:var(--font-app);">⇄ Aléatoire</button>
+</div>
+<ol id="playlist" style="list-style:decimal inside;padding:0;margin:0;max-height:380px;overflow:auto;"><li data-idx="0" data-src="Musique%20(1).mp3"><span class="t-name">Musique (1).mp3</span><span class="t-size">739.6 Ko</span></li><li data-idx="1" data-src="Musique%20(2).mp3"><span class="t-name">Musique (2).mp3</span><span class="t-size">8.43 Mo</span></li><li data-idx="2" data-src="Musique%20(3).mp3"><span class="t-name">Musique (3).mp3</span><span class="t-size">7.70 Mo</span></li><li data-idx="3" data-src="Musique%20(4).mp3"><span class="t-name">Musique (4).mp3</span><span class="t-size">4.30 Mo</span></li><li data-idx="4" data-src="Musique%20(5).mp3"><span class="t-name">Musique (5).mp3</span><span class="t-size">10.76 Mo</span></li><li data-idx="5" data-src="Musique%20(6).mp3"><span class="t-name">Musique (6).mp3</span><span class="t-size">2.19 Mo</span></li><li data-idx="6" data-src="Musique%20(7).mp3"><span class="t-name">Musique (7).mp3</span><span class="t-size">14.61 Mo</span></li></ol>
+</section>
+<style>
+#playlist li{padding:8px 10px;border-radius:6px;cursor:pointer;display:flex;justify-content:space-between;gap:10px;border:1px solid transparent;}
+#playlist li:hover{background:rgba(122,77,255,0.15);}
+#playlist li.active{background:var(--accent);color:white;border-color:var(--accent);}
+#playlist .t-size{font-size:0.8rem;color:var(--muted);}
+#playlist li.active .t-size{color:rgba(255,255,255,0.8);}
+</style>
+<script>
+(function(){
+  var pl = document.getElementById("playlist");
+  var audio = document.getElementById("player");
+  var lis = pl.querySelectorAll("li");
+  var cur = 0;
+  function play(i){
+    if(!lis.length) return;
+    cur = ((i % lis.length) + lis.length) % lis.length;
+    lis.forEach(function(li){ li.classList.remove("active"); });
+    lis[cur].classList.add("active");
+    audio.src = lis[cur].getAttribute("data-src");
+    audio.play().catch(function(){});
+    lis[cur].scrollIntoView({block:"nearest"});
+  }
+  lis.forEach(function(li){
+    li.addEventListener("click", function(){ play(parseInt(li.getAttribute("data-idx"),10)); });
+  });
+  document.getElementById("prev-trk").addEventListener("click", function(){ play(cur-1); });
+  document.getElementById("next-trk").addEventListener("click", function(){ play(cur+1); });
+  document.getElementById("shuffle-trk").addEventListener("click", function(){ play(Math.floor(Math.random()*lis.length)); });
+  audio.addEventListener("ended", function(){ play(cur+1); });
+  if(lis.length){ play(0); audio.pause(); } // load first but don't autoplay
+})();
+</script></main>
+</body>
+</html>
